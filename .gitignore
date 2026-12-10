@@ -1,0 +1,22 @@
+# Segredos (a chave da OpenAI fica só no computador de cada um)
+.env
+.env.*
+!.env.example
+
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Banco local, anexos enviados e índice gerado (recriados ao rodar)
+*.db
+*.sqlite3
+armazenamento/
+*.log
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.zip

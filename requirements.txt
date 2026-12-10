@@ -1,0 +1,35 @@
+# Backend e frontend
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+requests
+httpx
+python-dotenv
+pydantic
+
+# Banco de dados
+sqlalchemy
+psycopg2-binary
+pgvector
+
+# Processamento de arquivos
+pandas
+openpyxl
+pymupdf
+pytesseract
+pillow
+openai-whisper
+# DOCX: biblioteca ainda a confirmar nos materiais do curso (ex.: python-docx)
+
+# IA
+langchain
+langchain-openai
+langchain-groq
+sentence-transformers
+
+# Dashboard
+plotly
+
+# Testes
+pytest
